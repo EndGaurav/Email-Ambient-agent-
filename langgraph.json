@@ -1,0 +1,11 @@
+{
+    "graphs": {
+      "email_assistant": "email_assistant/email_assistant.py:email_assistant",
+      "email_assistant_hitl": "email_assistant/email_assistant_hitl.py:email_assistant"
+    },
+    "python_version": "3.11",
+    "env": ".env",
+    "dependencies": [
+      "."
+    ]
+  }
